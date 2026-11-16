@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>{{title}} | Thousand Hills Retreat Center</title>
+    <meta name="description" content="{{description}}">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Dancing+Script:wght@600;700&family=Nunito+Sans:ital,opsz,wght@0,6..12,300..800;1,6..12,400..700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="{{asset 'css/style.css'}}" />
+  </head>
+<body class="page-{{slug}}">
+  <a class="skip" href="#content">Skip to content</a>
+  <header class="site-header">
+    <div class="bar">
+      <a class="brand" href="index.html" aria-label="Thousand Hills Retreat Center home">
+        <img src="img/logo.jpg" alt="Thousand Hills Retreat Center">
+      </a>
+      {{> nav}}
+    </div>
+  </header>
+
+  <main id="content" class="post">
+    {{~> content}}
+  </main>
+
+  {{> footer}}
+</body>
+</html>

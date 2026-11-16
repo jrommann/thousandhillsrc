@@ -1,0 +1,15 @@
+{
+  "name": "thousandhillsrc-website",
+  "version": "1.0.0",
+  "main": "index.js",
+  "scripts": {
+    "build": "generate-md --layout ./layout --input ./input --output ./output"
+  },
+  "keywords": [],
+  "author": "jrommann@gmail.com",
+  "license": "ISC",
+  "description": "",
+  "dependencies": {
+    "markdown-styles": "^3.2.0"
+  }
+}

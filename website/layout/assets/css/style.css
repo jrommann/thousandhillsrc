@@ -1,0 +1,204 @@
+/* Thousand Hills Retreat Center — markdown-styles layout */
+:root {
+  --bark: #3a2519;
+  --bark-deep: #2a1a11;
+  --sky: #7f9cc6;
+  --sky-deep: #4f6f9e;
+  --paper: #f3f1ec;
+  --paper-2: #e6e3dc;
+  --ink: #2f2620;
+  --muted: #6b5f55;
+  --leaf: #7a9a3a;
+  --script: 'Dancing Script', 'Brush Script MT', cursive;
+  --sans: 'Nunito Sans', system-ui, -apple-system, 'Segoe UI', sans-serif;
+  --max: 1080px;
+  --text: 1.0625rem;
+}
+
+* { box-sizing: border-box; }
+html { -webkit-text-size-adjust: 100%; }
+body {
+  margin: 0;
+  font-family: var(--sans);
+  font-size: var(--text);
+  line-height: 1.7;
+  color: var(--ink);
+  background: var(--paper);
+}
+img { max-width: 100%; height: auto; display: block; }
+a { color: var(--sky-deep); text-underline-offset: 3px; }
+a:hover { color: var(--bark); }
+
+.skip { position: absolute; left: -999px; }
+.skip:focus { left: 1rem; top: 1rem; background: #fff; padding: .5rem 1rem; z-index: 10; }
+
+/* Header */
+.site-header {
+  background: var(--bark);
+  border-top: 10px solid var(--sky);
+}
+.site-header .bar {
+  max-width: var(--max);
+  margin: 0 auto;
+  padding: .75rem 1.25rem;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 1.5rem;
+  flex-wrap: wrap;
+}
+.brand img { height: 72px; width: auto; }
+.site-nav ul {
+  list-style: none; margin: 0; padding: 0;
+  display: flex; flex-wrap: wrap; gap: .25rem .5rem;
+}
+.site-nav a {
+  display: block;
+  padding: .35rem .6rem;
+  color: #e9e1d8;
+  text-decoration: none;
+  font-weight: 600;
+  font-size: .95rem;
+  border-bottom: 2px solid transparent;
+}
+.site-nav a:hover { color: #fff; border-bottom-color: var(--sky); }
+.page-home .n-home a, .page-about .n-about a, .page-grounds .n-grounds a,
+.page-cabins .n-cabins a, .page-events .n-events a, .page-stories .n-stories a,
+.page-give .n-give a, .page-visit .n-visit a {
+  color: #fff; border-bottom-color: var(--sky);
+}
+
+/* Content */
+main.post {
+  max-width: var(--max);
+  margin: 0 auto;
+  padding: 3rem 1.25rem 4rem;
+}
+main.post > * { max-width: 70ch; }
+main.post > figure, main.post > .hero, main.post > .gallery, main.post > .split, main.post > .cards { max-width: none; }
+
+h1, h2, h3 { color: var(--bark); line-height: 1.2; }
+h1 {
+  font-family: var(--script);
+  font-weight: 700;
+  font-size: clamp(2.4rem, 5vw, 3.5rem);
+  margin: 0 0 1.25rem;
+}
+h2 { font-size: 1.15rem; letter-spacing: .04em; text-transform: uppercase; color: var(--sky-deep); margin: 2rem 0 .75rem; }
+h1 .header-link, h2 .header-link, h3 .header-link { display: none; }
+
+p { margin: 0 0 1.1rem; }
+ul { padding-left: 1.25rem; }
+li { margin: .25rem 0; }
+li::marker { color: var(--sky-deep); }
+
+blockquote {
+  margin: 2rem 0;
+  padding: 1.5rem 1.75rem;
+  background: var(--bark);
+  color: #efe8df;
+  border-left: 6px solid var(--sky);
+  font-size: 1.2rem;
+  font-weight: 300;
+}
+blockquote p:last-child { margin-bottom: 0; }
+blockquote strong { color: var(--sky); font-weight: 600; }
+
+/* Figures */
+figure { margin: 2rem 0; }
+figure img { border-radius: 4px; box-shadow: 0 6px 24px rgba(42,26,17,.18); width: 100%; }
+figcaption { font-size: .9rem; color: var(--muted); margin-top: .6rem; }
+
+.hero { margin: -3rem -1.25rem 2.5rem; position: relative; }
+.hero img { width: 100%; max-height: 72vh; object-fit: cover; object-position: center 40%; }
+
+.tagline {
+  font-family: var(--script);
+  font-size: clamp(1.8rem, 4vw, 2.6rem);
+  color: var(--bark);
+  line-height: 1.3;
+  margin: 0 0 1.5rem;
+}
+.tagline span { color: var(--sky-deep); display: block; }
+
+/* Two-column split: text + image */
+.split {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) minmax(0, 1fr);
+  gap: 2.5rem;
+  align-items: start;
+  margin: 2rem 0;
+}
+.split img { width: 100%; border-radius: 4px; box-shadow: 0 6px 24px rgba(42,26,17,.18); }
+.split .tall img { max-height: 640px; object-fit: cover; }
+
+/* Galleries */
+.gallery {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 1rem;
+  margin: 2rem 0;
+}
+.gallery.two { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+.gallery img { width: 100%; height: 280px; object-fit: cover; border-radius: 4px; box-shadow: 0 6px 24px rgba(42,26,17,.15); }
+
+/* Card nav on home */
+.cards {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(220px, 1fr));
+  gap: 1rem;
+  margin: 2rem 0;
+}
+.cards a {
+  display: block;
+  padding: 1.25rem;
+  background: #fff;
+  border-top: 4px solid var(--sky);
+  text-decoration: none;
+  color: var(--ink);
+  box-shadow: 0 2px 10px rgba(42,26,17,.08);
+  transition: transform .15s ease, box-shadow .15s ease;
+}
+.cards a:hover { transform: translateY(-2px); box-shadow: 0 8px 20px rgba(42,26,17,.14); }
+.cards strong { display: block; font-family: var(--script); font-size: 1.6rem; color: var(--bark); line-height: 1.2; }
+.cards span { font-size: .92rem; color: var(--muted); }
+
+/* Testimonials */
+.testimonial {
+  background: #fff;
+  border-left: 4px solid var(--sky);
+  padding: 1.25rem 1.5rem;
+  margin: 1.5rem 0;
+  font-style: italic;
+  box-shadow: 0 2px 10px rgba(42,26,17,.06);
+}
+.testimonial cite { display: block; font-style: normal; font-weight: 700; margin-top: .5rem; color: var(--bark); }
+
+/* Event list */
+ul.events { list-style: none; padding: 0; columns: 2; column-gap: 2rem; }
+ul.events li { font-weight: 700; font-style: italic; color: var(--sky-deep); padding: .35rem 0; border-bottom: 1px solid var(--paper-2); break-inside: avoid; }
+
+.qr, .split img.qr { width: 160px; border-radius: 0; box-shadow: none; }
+.contact-card { background: #fff; padding: 1.5rem 1.75rem; box-shadow: 0 2px 10px rgba(42,26,17,.08); border-top: 4px solid var(--sky); }
+
+/* Footer */
+.site-footer {
+  background: var(--bark-deep);
+  color: #d9cfc4;
+  border-bottom: 10px solid var(--sky);
+}
+.site-footer .inner { max-width: var(--max); margin: 0 auto; padding: 2.5rem 1.25rem; font-size: .95rem; }
+.site-footer a { color: #b9cbe6; }
+.site-footer .tag { font-family: var(--script); font-size: 1.9rem; color: #fff; margin-bottom: .75rem; }
+.site-footer .small { font-size: .85rem; opacity: .8; margin: 0; }
+
+@media (max-width: 760px) {
+  .brand img { height: 52px; }
+  .site-header .bar { justify-content: center; }
+  .site-nav ul { justify-content: center; }
+  .split, .gallery, .gallery.two { grid-template-columns: 1fr; }
+  .gallery img { height: 240px; }
+  ul.events { columns: 1; }
+  main.post { padding-top: 2rem; }
+  .hero { margin-top: -2rem; }
+}
