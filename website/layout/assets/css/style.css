@@ -64,7 +64,7 @@ a:hover { color: var(--bark); }
 .site-nav a:hover { color: #fff; border-bottom-color: var(--sky); }
 .page-home .n-home a, .page-about .n-about a, .page-grounds .n-grounds a,
 .page-cabins .n-cabins a, .page-events .n-events a, .page-stories .n-stories a,
-.page-give .n-give a, .page-visit .n-visit a {
+.page-give .n-give a, .page-visit .n-visit a, .page-faq .n-faq a, .page-donate .n-donate a {
   color: #fff; border-bottom-color: var(--sky);
 }
 
@@ -180,6 +180,36 @@ ul.events li { font-weight: 700; font-style: italic; color: var(--sky-deep); pad
 
 .qr, .split img.qr { width: 160px; border-radius: 0; box-shadow: none; }
 .contact-card { background: #fff; padding: 1.5rem 1.75rem; box-shadow: 0 2px 10px rgba(42,26,17,.08); border-top: 4px solid var(--sky); }
+
+/* FAQ */
+.page-faq h3 {
+  font-size: 1.2rem;
+  color: var(--bark);
+  margin: 2rem 0 .5rem;
+  padding-top: 1.25rem;
+  border-top: 1px solid var(--paper-2);
+}
+.page-faq h1 + h3 { border-top: 0; padding-top: 0; }
+
+/* Buttons and donate */
+a.button, button.button {
+  display: inline-block;
+  padding: .7rem 1.6rem;
+  background: var(--bark);
+  color: #fff;
+  border: 0;
+  border-radius: 999px;
+  font: 700 1rem var(--sans);
+  letter-spacing: .03em;
+  text-decoration: none;
+  cursor: pointer;
+}
+a.button:hover, button.button:hover { background: var(--sky-deep); color: #fff; }
+.site-nav .n-donate a { background: var(--sky); color: var(--bark-deep); border-radius: 999px; padding: .35rem 1rem; border-bottom: 0; }
+.site-nav .n-donate a:hover, .page-donate .n-donate a { background: #fff; color: var(--bark-deep); }
+.donate-embed { max-width: 720px; margin: 1.5rem 0; min-height: 300px; }
+main.post > .donate-embed { max-width: 720px; }
+hr { border: 0; border-top: 1px solid var(--paper-2); margin: 2rem 0; }
 
 /* Footer */
 .site-footer {

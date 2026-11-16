@@ -18,7 +18,7 @@ description: Walking trails, gardens, prayer spaces, and cabins on 18 acres of K
   <li>Outdoor recreation</li>
   <li>A peaceful setting ideal for Bible study and personal reflection</li>
 </ul>
-<img src="img/reading.jpg" alt="A man reading a Bible while leaning against a tree">
+<img src="assets/images/reading.jpg" alt="A man reading a Bible while leaning against a tree">
 </div>
-<div class="tall"><img src="img/trail.jpg" alt="A person walking along a wooded trail in spring"></div>
+<div class="tall"><img src="assets/images/trail.jpg" alt="A person walking along a wooded trail in spring"></div>
 </div>

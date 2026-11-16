@@ -17,7 +17,7 @@ Throughout the year, Thousand Hills Retreat Center hosts a variety of Christ-cen
   <li>Monthly Service Days</li>
   <li>Special Seasonal Events</li>
 </ul>
-<img src="img/campfire.jpg" alt="Guests gathered around a campfire playing guitar">
+<img src="assets/images/campfire.jpg" alt="Guests gathered around a campfire playing guitar">
 </div>
 
-<figure><img src="img/cabins.jpg" alt="Collage of the retreat's cabins: a green cabin, a red cabin, and a wooden cabin with stairs"></figure>
+<figure><img src="assets/images/cabins.jpg" alt="Collage of the retreat's cabins: a green cabin, a red cabin, and a wooden cabin with stairs"></figure>

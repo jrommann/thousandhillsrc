@@ -11,7 +11,7 @@ Nestled among the peaceful rolling hills of Clarkson, Kentucky, Thousand Hills R
 Best of all, our ministry is offered at no cost, thanks to the generosity of faithful supporters who believe everyone deserves an opportunity to experience God’s peace.
 
 <figure>
-  <img src="img/founders.jpg" alt="Erin and Dave Paris seated on a white porch swing">
+  <img src="assets/images/founders.jpg" alt="Erin and Dave Paris seated on a white porch swing">
   <figcaption>Erin &amp; Dave Paris, Founders of Thousand Hills Retreat Center</figcaption>
 </figure>
 

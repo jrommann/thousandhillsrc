@@ -16,8 +16,13 @@ description: Pray, volunteer, provide meals, or make a tax-deductible donation t
   <li>Make a tax-deductible donation</li>
 </ul>
 <p>Together, we can continue offering hope, encouragement, and renewal for generations to come.</p>
-<p>Scan to donate and for more info, or visit <a href="https://ThousandHillsRC.org">ThousandHillsRC.org</a>.</p>
-<img class="qr" src="img/qr-donate.png" alt="QR code to donate and for more info">
+
+
+# Donate
+<div class="donate-embed">
+<div class="raisely-donate" data-campaign-path="thousand-hills-retreatcenter" data-height="800" data-profile="" data-width="100%"></div>
+<script src="https://cdn.raisely.com/v3/public/embed.js"></script>
 </div>
-<div class="tall"><img src="img/fire-pit.jpg" alt="An Adirondack chair beside a stone fire pit under green trees"></div>
+</div>
+<div class="tall"><img src="assets/images/fire-pit.jpg" alt="An Adirondack chair beside a stone fire pit under green trees"></div>
 </div>

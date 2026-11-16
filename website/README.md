@@ -55,7 +55,7 @@ npm run build
 | Path | Contents |
 |------|----------|
 | `input/` | One Markdown file per page |
-| `input/img/` | Photos extracted from the brochure (copied to `output/img/` on build) |
+| `layout/assets/images/` | Photos extracted from the brochure (copied to `output/assets/images/` on build) |
 | `layout/page.html` | Page template (Handlebars) |
 | `layout/partials/nav.html` | Site navigation |
 | `layout/partials/footer.html` | Shared footer |
