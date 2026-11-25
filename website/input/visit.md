@@ -12,8 +12,9 @@ description: Contact Thousand Hills Retreat Center in Clarkson, Kentucky.
 3310 Rock Creek Road &bull; Clarkson, Kentucky 42726</p>
 <p>Phone: <a href="tel:+12708914666">(270) 891-4666</a><br>
 Email: <a href="mailto:ThousandHillsRetreatCenter@gmail.com">ThousandHillsRetreatCenter@gmail.com</a><br>
-Web: <a href="https://ThousandHillsRC.org">ThousandHillsRC.org</a></p>
-<p>Follow us on Facebook.</p>
+Facebook: <a href="https://www.facebook.com/ThousandHillsRC">ThousandHillsRC</a><br>
+Instagram: <a href="https://www.instagram.com/thousandhillsretreatcenter">thousandhillsretreatcenter</a>
+</p>
 </div>
 
 <p class="tagline">Rest, Recharge, and Restore.</p>
