@@ -221,7 +221,7 @@ hr { border: 0; border-top: 1px solid var(--paper-2); margin: 2rem 0; }
 .site-footer a { color: #b9cbe6; }
 .site-footer .tag { font-family: var(--script); font-size: 1.9rem; color: #fff; margin-bottom: .75rem; }
 .site-footer .small { font-size: .85rem; opacity: .8; margin: 0; }
-
+.site-footer img {   display: inline-block; vertical-align: middle; max-width: 100%; height: auto; }
 @media (max-width: 760px) {
   .brand img { height: 52px; }
   .site-header .bar { justify-content: center; }
