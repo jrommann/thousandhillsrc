@@ -64,4 +64,4 @@ We are a 501(c)(3) and all donations are tax deductible. Click on button below i
 
 ### Calendar?
 
-Retreats and events are added to the calendar monthly. See home page and link on Facebook for upcoming events and service days.
+See our <a href="https://www.facebook.com/ThousandHillsRC">Facebook</a> for upcoming events and service days.
