@@ -66,7 +66,16 @@ try {
     & $generateMd --layout $layout --input $input_ --output $output
     if ($LASTEXITCODE -ne 0) { throw "generate-md failed (exit code $LASTEXITCODE)." }
 
-    $pages = @(Get-ChildItem -Path $output -Filter *.html -File)
+    $currentDate = Get-Date -Format "yyyy-MM-dd"
+    $currentTime = Get-Date -Format "HH:mm:ss"
+    $pages = Get-ChildItem -Path $output -Filter *.html -File
+    foreach ($page in $pages) {
+        $content = Get-Content $page.FullName -Raw
+        $content = $content.Replace("[LAST_UPDATED]", $currentDate)
+        $content = $content.Replace("[LAST_TIME]", $currentTime)
+        Set-Content -Path $page.FullName -Value $content -Encoding UTF8
+    }
+
     Write-Host ("Done. Built {0} page(s) into {1}" -f $pages.Count, $output) -ForegroundColor Green
 
     if ($Open) {
