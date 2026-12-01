@@ -66,14 +66,18 @@ try {
     & $generateMd --layout $layout --input $input_ --output $output
     if ($LASTEXITCODE -ne 0) { throw "generate-md failed (exit code $LASTEXITCODE)." }
 
-    $currentDate = Get-Date -Format "yyyy-MM-dd"
+        $currentDate = Get-Date -Format "yyyy-MM-dd"
     $currentTime = Get-Date -Format "HH:mm:ss"
     $pages = Get-ChildItem -Path $output -Filter *.html -File
     foreach ($page in $pages) {
-        $content = Get-Content $page.FullName -Raw
+        # Use [System.IO.File] to read the content to avoid PowerShell's default encoding issues
+        $content = [System.IO.File]::ReadAllText($page.FullName)
+        
         $content = $content.Replace("[LAST_UPDATED]", $currentDate)
         $content = $content.Replace("[LAST_TIME]", $currentTime)
-        Set-Content -Path $page.FullName -Value $content -Encoding UTF8
+        
+        # Use .NET to write the file as pure UTF-8 without BOM
+        [System.IO.File]::WriteAllText($page.FullName, $content, [System.Text.Encoding]::UTF8)
     }
 
     Write-Host ("Done. Built {0} page(s) into {1}" -f $pages.Count, $output) -ForegroundColor Green
