@@ -26,6 +26,7 @@ body {
   background: var(--paper);
 }
 img { max-width: 100%; height: auto; display: block; }
+.img-margin { margin-bottom: 1.5rem; border-radius: 4px; }
 a { color: var(--sky-deep); text-underline-offset: 3px; }
 a:hover { color: var(--bark); }
 
