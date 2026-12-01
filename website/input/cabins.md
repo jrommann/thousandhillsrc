@@ -23,3 +23,4 @@ description: Private cabins with lodging, linens, simple meals, and no Wi-Fi by 
 > There is no Wi-Fi here, and that’s intentional. Instead of scrolling through screens, spend your time listening to birds sing, walking quiet trails, opening God’s Word, and rediscovering the peace that only He can provide.
 
 <figure><img src="assets/images/cabin-interior.jpg" alt="Cabin interior with a sofa, armchairs, and a pool table"></figure>
+<figure><img src="assets/images/cabins.jpg" alt="Collage of the retreat's cabins: a green cabin, a red cabin, and a wooden cabin with stairs"></figure>
