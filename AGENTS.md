@@ -62,6 +62,7 @@ cd website
 ```
 
 - Credentials come from `.dev.env` or `.env`. Keys: `FTP_HOST`, `FTP_USER`, `FTP_PASS`, `FTP_PATH`, `FTP_PORT`.
+- The Dev site is live at **https://dev.thousandhillsrc.org**. After a Dev deploy, check the site there to confirm pages render correctly.
 - These env files are gitignored. Never commit credentials and never print them in logs or output.
 - Deployment uploads every file in `output/` with curl. It uses `--ftp-create-dirs` and retries failed uploads 3 times.
 
@@ -96,4 +97,19 @@ The tests verify:
 - `[LAST_UPDATED]` and `[LAST_TIME]` placeholders are replaced.
 - Source files have valid front matter.
 
-**Known issue:** The current `build.ps1` writes a UTF-8 BOM, which violates the encoding rule. The test `test_no_utf8_bom_in_output` will fail until the build script is fixed to use `[System.Text.UTF8Encoding]($false)` when writing files.
+**Known issue (fixed):** `build.ps1` previously wrote a UTF-8 BOM. It now uses `[System.Text.UTF8Encoding]($false)` so output has no BOM. The test `test_no_utf8_bom_in_output` guards against regressions.
+
+### Post-deploy verification (Dev)
+
+After deploying to Dev (`deploy.ps1 1` in `website/`), run:
+
+```powershell
+python -m pytest tests/test_dev_site.py -v
+```
+
+These tests make real HTTP requests to **https://dev.thousandhillsrc.org** and verify:
+- The site is reachable and returns HTTP 200.
+- Every expected page serves successfully.
+- Pages are full HTML documents with the right content.
+- No unresolved `[LAST_UPDATED]` / `[LAST_TIME]` placeholders remain.
+- The "Last updated" stamp on Dev matches the local build. A mismatch means Dev is serving an older build; rebuild and redeploy.
