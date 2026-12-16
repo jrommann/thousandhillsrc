@@ -63,6 +63,7 @@ cd website
 
 - Credentials come from `.dev.env` or `.env`. Keys: `FTP_HOST`, `FTP_USER`, `FTP_PASS`, `FTP_PATH`, `FTP_PORT`.
 - The Dev site is live at **https://dev.thousandhillsrc.org**. After a Dev deploy, check the site there to confirm pages render correctly.
+- The Production site is live at **https://thousandhillsrc.org**.
 - These env files are gitignored. Never commit credentials and never print them in logs or output.
 - Deployment uploads every file in `output/` with curl. It uses `--ftp-create-dirs` and retries failed uploads 3 times.
 
@@ -70,7 +71,7 @@ cd website
 
 - **Never edit files in `website/output/`.** They are generated. Changes must go into `input/`, `layout/`, or the scripts, then rebuild.
 - **Do not commit `.env` or `.dev.env` files.** The `.gitignore` blocks `*.env`, but check before any commit.
-- **Do not run deploy against Prod unless the user clearly asks for it.**
+- **Do not run deploy against Prod unless the user clearly asks for it.** Verify changes on Dev first, then check https://thousandhillsrc.org after a Prod deploy to confirm pages render correctly.
 - Keep encoding consistent: write text files as UTF-8 without BOM. PowerShell 5.x can add a BOM by default, which breaks some pages. Use `[System.IO.File]::WriteAllText` with `UTF8Encoding` if you script file writes.
 - The site has no automated tests. After content or layout changes, run the build and open the output to verify pages render correctly.
 

@@ -177,7 +177,8 @@ These tests check https://dev.thousandhillsrc.org for reachability, correct page
 
 ### Notes
 
-- The Dev site is live at https://dev.thousandhillsrc.org.
+- The Dev site is live at https://dev.thousandhillsrc.org. Verify with `python -m pytest tests/test_dev_site.py -v`.
+- The Production site is live at https://thousandhillsrc.org. Check it after a Prod deploy to confirm pages render correctly.
 - Do not deploy to Prod unless you clearly intend to — there is no confirmation prompt beyond the environment number you pass.
 - Uploads require curl on PATH (`curl.exe` ships with Windows 10/11).
 
