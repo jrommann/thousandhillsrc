@@ -75,3 +75,4 @@ out/
 *.vsix
 website/node_modules
 *.env
+tests/__pycache__
