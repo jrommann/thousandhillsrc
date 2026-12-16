@@ -2,6 +2,8 @@
 
 Static site generated from the Thousand Hills brochure PDF using [markdown-styles](https://github.com/mixu/markdown-styles). Each brochure section is its own Markdown page.
 
+This README lives in the repo root. Site sources and build/deploy scripts live in the `website/` folder, and tests live in `tests/`. See [AGENTS.md](AGENTS.md) for AI agent guidance.
+
 ## Requirements
 
 - [Node.js](https://nodejs.org) (includes npm). Tested with Node 24.
@@ -158,11 +160,17 @@ Each file is uploaded with retries (3 attempts), remote folders are created as n
 
 ### 4. Verify on Dev
 
-After a Dev deploy, confirm the live site serves your build:
+After a Dev deploy, confirm the live site serves your build (from the repo root):
 
 ```powershell
 cd ..   # repo root
 python -m pytest tests/test_dev_site.py -v
+```
+
+Or run all tests from the repo root:
+
+```powershell
+python -m pytest tests/
 ```
 
 These tests check https://dev.thousandhillsrc.org for reachability, correct pages, no unresolved `[LAST_UPDATED]` / `[LAST_TIME]` placeholders, and a build stamp that matches your local output. A stamp mismatch means Dev is serving an older build — rebuild and redeploy.
