@@ -62,8 +62,3 @@ FTP host: `ftp.thousandhillsrc.org`, port 21.
 - Keep text files UTF-8 without BOM.
 - Do not deploy to Prod unless clearly asked; verify on Dev first.
 - Keep secrets out of git and logs.
-
-## Open tasks
-
-- Deploy to production
-- Build a blog app
