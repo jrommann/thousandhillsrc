@@ -71,13 +71,16 @@ try {
     $pages = Get-ChildItem -Path $output -Filter *.html -File
     foreach ($page in $pages) {
         # Use [System.IO.File] to read the content to avoid PowerShell's default encoding issues
-        $content = [System.IO.File]::ReadAllText($page.FullName)
+        $content = [System.IO.File]::ReadAllText($page.FullName)  # strips any existing BOM
         
         $content = $content.Replace("[LAST_UPDATED]", $currentDate)
         $content = $content.Replace("[LAST_TIME]", $currentTime)
         
-        # Use .NET to write the file as pure UTF-8 without BOM
-        [System.IO.File]::WriteAllText($page.FullName, $content, [System.Text.Encoding]::UTF8)
+        # Use .NET to write the file as pure UTF-8 without BOM.
+        # NOTE: [System.Text.Encoding]::UTF8 includes a BOM. The new
+        # UTF8Encoding($false) instance writes no BOM.
+        $utf8NoBom = New-Object System.Text.UTF8Encoding($false)
+        [System.IO.File]::WriteAllText($page.FullName, $content, $utf8NoBom)
     }
 
     Write-Host ("Done. Built {0} page(s) into {1}" -f $pages.Count, $output) -ForegroundColor Green
